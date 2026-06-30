@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Create a report to help us improve
+about: Help me improve Temporal Storage one Timeline at a time!
 title: ''
 labels: ''
 assignees: ''
